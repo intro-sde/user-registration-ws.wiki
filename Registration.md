@@ -6,7 +6,7 @@ Result:
 ```json
 [{"userId":"1","firstname":"Julia","lastname":"Hermann","email":"julia@gmail.com","birthyear":"1993"},{"userId":"10","firstname":"Jacek","lastname":"Rafaelle","email":"Jacek@gmail.com","birthyear":"1993"}
 ```
-
+---
 
 `checkUser` `[userId]` Checks if user is in the list of users and returns a text accordingly.
 
